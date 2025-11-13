@@ -1,0 +1,133 @@
+/* Header */
+.header {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.header .inner-logo img {
+  max-height: 50px;
+  max-width: 100%;
+}
+
+.header .inner-menu > ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.header .inner-menu > ul > li {
+  margin-left: 20px;
+}
+/* End Header */
+
+
+/* Footer */
+.footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+/* End Footer */
+
+
+
+/* ===================== */
+/* CSS cho trang sản phẩm */
+/* ===================== */
+.product-item {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+  padding-bottom: 12px;
+  height: 100%;
+}
+
+.product-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.product-item .inner-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9f9f9;
+}
+
+.product-item .inner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-item:hover .inner-image img {
+  transform: scale(1.05);
+}
+
+.product-item .inner-content {
+  padding: 10px;
+}
+
+.product-item .inner-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+  margin: 8px 0;
+  min-height: 45px; /* giúp tiêu đề đều nhau */
+}
+
+.product-item .inner-price-new {
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.product-item .inner-price-old {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 0.95rem;
+  margin-left: 6px;
+}
+
+.product-item .inner-discount {
+  display: inline-block;
+  background-color: #ff3b30;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 2px 6px;
+  margin-top: 4px;
+}
+
+/* Căn đều khoảng cách giữa các sản phẩm */
+.row {
+  row-gap: 20px;
+}
+
+/* Responsive: 3 cột trên PC, 2 trên tablet, 1 trên mobile */
+@media (max-width: 992px) {
+  .col-4 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 576px) {
+  .col-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}

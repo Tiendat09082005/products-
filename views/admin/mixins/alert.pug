@@ -1,0 +1,18 @@
+mixin alert-success(time)
+    - if (messages.thanhcong)
+        .message.info
+            div(
+                class = "alert alert-success"
+                data-time = time
+                show-alert
+            )   #{messages.thanhcong} <span close-alert>X</span>
+
+
+mixin alert-error(time)
+    - if (messages.error)
+        .message.info
+            div(
+                class = "alert alert-danger"
+                data-time = time
+                show-alert
+            )   #{messages.error} <span close-alert>X</span>
